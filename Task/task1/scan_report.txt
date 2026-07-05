@@ -1,0 +1,37 @@
+=========== NMAP SCAN REPORT ===========
+Scan Time : 2026-02-16 22:53:57
+Target    : 192.168.100.20
+=========================================
+
+Host IP   : 192.168.100.20
+
+Open Ports and Services:
+-----------------------------------------------
+Port       Service         Version             
+-----------------------------------------------
+21         ftp             2.3.4               
+22         ssh             4.7p1 Debian 8ubuntu1
+23         telnet                              
+25         smtp                                
+53         domain          9.4.2               
+80         http            2.2.8               
+111        rpcbind         2                   
+139        netbios-ssn     3.X - 4.X           
+445        netbios-ssn     3.X - 4.X           
+512        exec                                
+513        login                               
+514        shell                               
+1099       java-rmi                            
+1524       bindshell                           
+2049       nfs             2-4                 
+2121       ftp             1.3.1               
+3306       mysql           5.0.51a-3ubuntu5    
+5432       postgresql      8.3.0 - 8.3.7       
+5900       vnc                                 
+6000       X11                                 
+6667       irc                                 
+8009       ajp13                               
+8180       http            1.1                 
+
+Scan Completed Successfully.
+=========================================
